@@ -3,10 +3,8 @@ class CompteurPage:
     total_visites = 0
 
     def __init__(self, nom_page):
-        
         self.nom_page = nom_page
-        self.visites = 0
-        
+        self.visites = 0        
         CompteurPage.total_visites += 1
 
     def ajouter_visite(self):
