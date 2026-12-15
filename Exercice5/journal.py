@@ -12,7 +12,6 @@ class JournalTaches:
         """Appelé à la fin du bloc with."""
         if self.fichier:
             self.fichier.close()
-        # Retourner False pour propager les exceptions si elles existent
         return False
 
     def ajouter_tache(self, description: str):
